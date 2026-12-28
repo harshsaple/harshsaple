@@ -16,7 +16,7 @@ Software engineer at Salesforce, building Kubernetes infrastructure for database
 ## Projects
 
 - **[communiAgent](https://github.com/harshsaple/communiAgent)**: Java messaging layer between services in the cloud and on-premise systems.
-- **[Let-The-Ambulance-Pass](https://github.com/harshsaple/Let-The-Ambulance-Pass)**: hackathon project that routes ambulances on the fastest path and clears traffic along it (Flask, Google Geocoding, INRIX).
+- **[Let-The-Ambulance-Pass](https://github.com/harshsaple/Let-The-Ambulance-Pass)**: smart ambulance routing system that finds the fastest route and manages traffic along it (Flask, Google Geocoding, INRIX).
 - **[ML-Notebooks](https://github.com/harshsaple/ML-Notebooks)**: machine learning projects and case studies.
 
 ## Publications
