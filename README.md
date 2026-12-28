@@ -19,6 +19,10 @@ Software engineer at Salesforce, building Kubernetes infrastructure for database
 - **[Let-The-Ambulance-Pass](https://github.com/harshsaple/Let-The-Ambulance-Pass)**: smart ambulance routing system that finds the fastest route and manages traffic along it (Flask, Google Geocoding, INRIX).
 - **[ML-Notebooks](https://github.com/harshsaple/ML-Notebooks)**: machine learning projects and case studies.
 
+## Writing
+
+- [What is a Kubernetes Operator? A practical guide with a real reconcile loop](https://dev.to/harshsaple/what-is-a-kubernetes-operator-a-practical-guide-with-a-real-reconcile-loop-28ej) (DEV)
+
 ## Publications
 
 - *Sentiment Analysis of Product Reviews Using Deep Learning and Transformer Models* (research paper)
