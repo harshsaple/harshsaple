@@ -1,21 +1,26 @@
 # Harsh Saple
 
-Software engineer based in Santa Clara, California. I build scalable backend systems and cloud infrastructure, and I work on LLM tooling such as retrieval-augmented generation (RAG).
+Software engineer at Salesforce, building Kubernetes infrastructure for databases and storage.
 
-## Skills
+🌐 **[harshsaple.dev](https://harshsaple.dev)** · 📄 [Resume](https://harshsaple.dev/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/harshsaple/)
 
-- **Languages:** Java, Python, C++, TypeScript
-- **Cloud and infrastructure:** AWS, Kubernetes
-- **AI and ML:** LLM applications, RAG, machine learning in Jupyter notebooks
+## What I work on
+
+- Kubernetes operators and Custom Resources for stateful, tier-0 services
+- Operator observability: Prometheus metrics and Grafana dashboards for reconciliation health
+- Release safety: nightly validation and regression harnesses across AWS and GCP clusters
+- Earlier: on-prem-to-cloud messaging (Kafka, Spring Boot), Agent CLI on GraalVM, RAG apps with LLMs
+
+**Tools I use most:** Java, Go, Python · Kubernetes, Helm, Terraform · AWS, GCP · Kafka, MongoDB, Redis · Prometheus, Grafana
 
 ## Projects
 
-- **[communiAgent](https://github.com/harshsaple/communiAgent)**: Java messaging layer that connects services deployed in the cloud to on-premise systems.
-- **[khoj](https://github.com/harshsaple/khoj)**: Java tool for querying documents with an LLM and extracting insights using RAG.
-- **[Let-The-Ambulance-Pass](https://github.com/harshsaple/Let-The-Ambulance-Pass)**: smart ambulance routing system that finds the fastest route and manages traffic along it. Built with Python (Flask), the Google Geocoding API and INRIX routing APIs.
+- **[communiAgent](https://github.com/harshsaple/communiAgent)**: Java messaging layer between services in the cloud and on-premise systems.
+- **[Let-The-Ambulance-Pass](https://github.com/harshsaple/Let-The-Ambulance-Pass)**: hackathon project that routes ambulances on the fastest path and clears traffic along it (Flask, Google Geocoding, INRIX).
 - **[ML-Notebooks](https://github.com/harshsaple/ML-Notebooks)**: machine learning projects and case studies.
 
-## Contact
+## Publications
 
-- LinkedIn: [linkedin.com/in/harshsaple](https://www.linkedin.com/in/harshsaple/)
-- GitHub: [github.com/harshsaple](https://github.com/harshsaple)
+- *Sentiment Analysis of Product Reviews Using Deep Learning and Transformer Models* (research paper)
+
+MS in Computer Science & Engineering, Santa Clara University · Based in the Bay Area
