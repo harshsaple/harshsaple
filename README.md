@@ -13,13 +13,6 @@ Software engineer at Salesforce, building Kubernetes infrastructure for database
 
 **Tools I use most:** Java, Go, Python · Kubernetes, Helm, Terraform · AWS, GCP · Kafka, MongoDB, Redis · Prometheus, Grafana
 
-## Free Kubernetes tools
-
-Run in the browser, nothing you paste is sent anywhere. All at [harshsaple.dev/tools](https://harshsaple.dev/tools/?utm_source=github&utm_medium=profile).
-
-- **[CronJob schedule checker](https://harshsaple.dev/tools/kubernetes-cronjob-schedule/?utm_source=github&utm_medium=profile)**: explains a CronJob schedule in plain English, shows the next runs in any time zone, and flags daylight saving and day-of-week pitfalls.
-- **[CPU and memory units converter](https://harshsaple.dev/tools/kubernetes-resource-units/?utm_source=github&utm_medium=profile)**: converts quantities like `500m`, `512Mi` and `1.5Gi`, catches mistakes like `M` versus `Mi`, and gives the QoS class for requests and limits.
-
 ## Projects
 
 - **[Let-The-Ambulance-Pass](https://github.com/harshsaple/Let-The-Ambulance-Pass)**: hackathon team project that finds the fastest traffic-aware route for an ambulance and draws it on a map (Flask, Google Geocoding, INRIX Routing).
